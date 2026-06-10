@@ -331,8 +331,8 @@ body.red-theme {
 }
 
 body.blue-theme {
-  --main-accent-color: #2563EB;   /* Modern Bright Blue */
-  --link-hover-color: #3B82F6;    /* Lighter Sky Blue */
+  --main-accent-color: #9e29b5;   /* Modern Bright Blue */
+  --link-hover-color: #9e29b5;    /* Lighter Sky Blue */
 }
 
 body.green-theme {
